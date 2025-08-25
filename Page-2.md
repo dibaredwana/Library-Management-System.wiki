@@ -15,11 +15,11 @@ The Library Management System (LMS) is a software application designed to manage
 * Issue books to users based on availability.
 * Return books and update availability.
 * Calculate and apply late return fines.
-### Due Date & Fine Management
+### 4. Due Date & Fine Management
 * Set borrowing periods.
 * Notify users of due dates.
 * Automatically calculate overdue fines.
-### Report Generation
+### 5. Report Generation
 * Generate reports of borrowed/returned books.
 * View active users and borrowing history.
 * Track popular books and usage statistics.
