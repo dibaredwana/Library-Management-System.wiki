@@ -79,7 +79,7 @@ Postconditions: Book is marked as issued and due date is set.
 
 Description: Librarian issues book to a student and updates system records.
 
-📤 9. Return Book
+## 9. Return Book
 
 Actors: Librarian, Student
 
@@ -89,7 +89,7 @@ Postconditions: Book status is updated to available. Fines (if any) are calculat
 
 Description: Librarian accepts returned book and updates borrowing history and fine records.
 
-⏳ 10. Calculate Overdue Fine
+## 10. Calculate Overdue Fine
 
 Actors: System (automated), Librarian
 
@@ -99,7 +99,7 @@ Postconditions: Fine amount is added to user account.
 
 Description: System calculates fine based on number of overdue days and notifies librarian/user.
 
-🔔 11. Notify Due Date
+## 11. Notify Due Date
 
 Actors: System (automated)
 
@@ -109,7 +109,7 @@ Postconditions: Notification is sent to user.
 
 Description: System automatically alerts students before due dates via email/notification.
 
-📈 12. Generate Reports
+## 12. Generate Reports
 
 Actors: Librarian, Admin
 
@@ -119,7 +119,7 @@ Postconditions: Report is displayed/downloaded.
 
 Description: User selects report type (e.g., most borrowed books, late returns), and system generates report.
 
-🛡️ 13. Authenticate User
+## 13. Authenticate User
 
 Actors: All (Student, Librarian, Admin)
 
@@ -129,7 +129,7 @@ Postconditions: Access is granted based on user role.
 
 Description: Users log in with ID and password; system authenticates and redirects them accordingly.
 
-🔒 14. Access Control
+## 14. Access Control
 
 Actors: System
 
@@ -139,7 +139,7 @@ Postconditions: Access is limited to role-based features.
 
 Description: System ensures students can only view/search, librarians can manage books, admins can manage users.
 
-🧾 15. View Borrowing History
+## 15. View Borrowing History
 
 Actors: Student, Librarian
 
@@ -149,7 +149,7 @@ Postconditions: List of past and current borrowings is shown.
 
 Description: System shows borrowing history for students and allows librarians to access global borrowing records.
 
-📁 16. Backup and Recovery
+## 16. Backup and Recovery
 
 Actors: System, Admin
 
@@ -159,7 +159,7 @@ Postconditions: Data is backed up or restored successfully.
 
 Description: System performs automated or manual backups; admins can trigger recovery when needed.
 
-🧑‍💼 17. Monitor System Logs
+## 17. Monitor System Logs
 
 Actors: Admin
 
