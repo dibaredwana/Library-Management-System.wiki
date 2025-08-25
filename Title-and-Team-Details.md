@@ -6,9 +6,6 @@
 * Redwana Jahan (Roll: 359)
 * Sabbir Ahmed (Roll:2167)
 
-Batch 50
-
 Department of Computer Science and Engineering
-
-Jahangirnagar Universiy, Bangladesh
-
+***
+Batch 50
